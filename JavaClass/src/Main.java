@@ -26,3 +26,19 @@
 //}
 
 // parameterized constructor
+class Geeks {
+    String name;
+    int id;
+
+    //parameterized constructor
+    Geeks(String name, int id) {
+        this.name = name;
+        this.id = id;
+    }
+
+    public static void main(String[] args) {
+        Geeks obj = new Geeks("Aman", 101);
+        System.out.println("Name : " + obj.name);
+        System.out.println("ID : " + obj.id);
+    }
+}
