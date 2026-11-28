@@ -26,19 +26,39 @@
 //}
 
 // parameterized constructor
+//class Geeks {
+//    String name;
+//    int id;
+//
+//    //parameterized constructor
+//    Geeks(String name, int id) {
+//        this.name = name;
+//        this.id = id;
+//    }
+//
+//    public static void main(String[] args) {
+//        Geeks obj = new Geeks("Aman", 101);
+//        System.out.println("Name : " + obj.name);
+//        System.out.println("ID : " + obj.id);
+//    }
+//}
+
 class Geeks {
     String name;
-    int id;
 
-    //parameterized constructor
-    Geeks(String name, int id) {
+    Geeks(String name) {
         this.name = name;
-        this.id = id;
+    }
+
+    //copy constructor
+    Geeks(Geeks obj) {
+        this.name = obj.name;
     }
 
     public static void main(String[] args) {
-        Geeks obj = new Geeks("Aman", 101);
-        System.out.println("Name : " + obj.name);
-        System.out.println("ID : " + obj.id);
+        Geeks obj1 = new Geeks("Aman");
+        Geeks obj2 = new Geeks(obj1);
+        System.out.println(obj1.name);
+        System.out.println(obj2.name);
     }
 }
