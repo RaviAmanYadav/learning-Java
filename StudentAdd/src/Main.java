@@ -25,10 +25,10 @@ public class Main {
 
         // Set valid age
         s.setAge(20);
-        System.out.println("Age: " + s.getAge());
+        System.out.print("Age: " + s.getAge());
 
         // Attempt to set invalid age
         s.setAge(-5);
-        System.out.println("Age: " + s.getAge());
+        System.out.print("Age: " + s.getAge());
     }
 }
